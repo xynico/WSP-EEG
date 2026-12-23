@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="472" viewBox="0 0 620 472">
+<title>Matched minus donor balanced accuracy per participant</title>
+<rect width="620" height="472" fill="white"/>
+<text x="5" y="25" font-family="Arial" font-size="21" font-weight="700" fill="#142f43" text-anchor="start">Dataset</text>
+<text x="328" y="25" font-family="Arial" font-size="20" font-weight="700" fill="#142f43" text-anchor="middle">Individual differences (points)</text>
+<text x="614" y="25" font-family="Arial" font-size="20" font-weight="700" fill="#142f43" text-anchor="end">Mean</text>
+<line x1="155.0" y1="40" x2="155.0" y2="396" stroke="#dce5e8" stroke-width="1.4"/>
+<text x="155.0" y="418" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">-30</text>
+<line x1="201.5" y1="40" x2="201.5" y2="396" stroke="#dce5e8" stroke-width="1.4"/>
+<text x="201.5" y="418" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">-20</text>
+<line x1="248.0" y1="40" x2="248.0" y2="396" stroke="#dce5e8" stroke-width="1.4"/>
+<text x="248.0" y="418" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">-10</text>
+<line x1="294.5" y1="40" x2="294.5" y2="396" stroke="#426174" stroke-width="2"/>
+<text x="294.5" y="418" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">0</text>
+<line x1="341.0" y1="40" x2="341.0" y2="396" stroke="#dce5e8" stroke-width="1.4"/>
+<text x="341.0" y="418" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">10</text>
+<line x1="387.5" y1="40" x2="387.5" y2="396" stroke="#dce5e8" stroke-width="1.4"/>
+<text x="387.5" y="418" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">20</text>
+<line x1="434.0" y1="40" x2="434.0" y2="396" stroke="#dce5e8" stroke-width="1.4"/>
+<text x="434.0" y="418" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">30</text>
+<line x1="480.5" y1="40" x2="480.5" y2="396" stroke="#dce5e8" stroke-width="1.4"/>
+<text x="480.5" y="418" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">40</text>
+<line x1="527.0" y1="40" x2="527.0" y2="396" stroke="#dce5e8" stroke-width="1.4"/>
+<text x="527.0" y="418" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">50</text>
+<text x="5" y="64" font-family="Arial" font-size="19" font-weight="600" fill="#00766e" text-anchor="start">12JFPM</text>
+<circle cx="307.06" cy="58.00" r="4.7" fill="#61aaa5"/>
+<circle cx="311.72" cy="49.00" r="4.7" fill="#61aaa5"/>
+<circle cx="320.69" cy="58.00" r="4.7" fill="#61aaa5"/>
+<circle cx="325.00" cy="49.00" r="4.7" fill="#61aaa5"/>
+<circle cx="340.43" cy="58.00" r="4.7" fill="#61aaa5"/>
+<circle cx="351.91" cy="58.00" r="4.7" fill="#61aaa5"/>
+<circle cx="359.80" cy="49.00" r="4.7" fill="#61aaa5"/>
+<circle cx="362.31" cy="58.00" r="4.7" fill="#61aaa5"/>
+<circle cx="466.00" cy="58.00" r="4.7" fill="#61aaa5"/>
+<circle cx="478.92" cy="58.00" r="4.7" fill="#61aaa5"/>
+<path d="M362.38425925925924 49l8 9 -8 9 -8 -9Z" stroke="white" stroke-width="1.5" fill="#142f43"/>
+<text x="614" y="64" font-family="Arial" font-size="20" font-weight="600" fill="#142f43" text-anchor="end">+14.6</text>
+<text x="5" y="103" font-family="Arial" font-size="19" font-weight="600" fill="#00766e" text-anchor="start">Benchmark</text>
+<circle cx="327.22" cy="97.00" r="4.7" fill="#61aaa5"/>
+<circle cx="327.22" cy="88.00" r="4.7" fill="#61aaa5"/>
+<circle cx="328.51" cy="106.00" r="4.7" fill="#61aaa5"/>
+<circle cx="355.64" cy="97.00" r="4.7" fill="#61aaa5"/>
+<circle cx="358.22" cy="88.00" r="4.7" fill="#61aaa5"/>
+<circle cx="361.24" cy="106.00" r="4.7" fill="#61aaa5"/>
+<circle cx="375.44" cy="97.00" r="4.7" fill="#61aaa5"/>
+<circle cx="380.61" cy="88.00" r="4.7" fill="#61aaa5"/>
+<circle cx="388.36" cy="97.00" r="4.7" fill="#61aaa5"/>
+<circle cx="433.14" cy="97.00" r="4.7" fill="#61aaa5"/>
+<path d="M363.56111111111113 88l8 9 -8 9 -8 -9Z" stroke="white" stroke-width="1.5" fill="#142f43"/>
+<text x="614" y="103" font-family="Arial" font-size="20" font-weight="600" fill="#142f43" text-anchor="end">+14.9</text>
+<text x="5" y="142" font-family="Arial" font-size="19" font-weight="600" fill="#00766e" text-anchor="start">Dong</text>
+<circle cx="313.88" cy="136.00" r="4.7" fill="#61aaa5"/>
+<circle cx="350.04" cy="136.00" r="4.7" fill="#61aaa5"/>
+<circle cx="351.61" cy="127.00" r="4.7" fill="#61aaa5"/>
+<circle cx="360.74" cy="136.00" r="4.7" fill="#61aaa5"/>
+<circle cx="364.25" cy="127.00" r="4.7" fill="#61aaa5"/>
+<circle cx="366.83" cy="145.00" r="4.7" fill="#61aaa5"/>
+<circle cx="406.88" cy="136.00" r="4.7" fill="#61aaa5"/>
+<circle cx="419.79" cy="136.00" r="4.7" fill="#61aaa5"/>
+<circle cx="435.29" cy="136.00" r="4.7" fill="#61aaa5"/>
+<circle cx="470.17" cy="136.00" r="4.7" fill="#61aaa5"/>
+<path d="M383.9469579397211 127l8 9 -8 9 -8 -9Z" stroke="white" stroke-width="1.5" fill="#142f43"/>
+<text x="614" y="142" font-family="Arial" font-size="20" font-weight="600" fill="#142f43" text-anchor="end">+19.2</text>
+<text x="5" y="181" font-family="Arial" font-size="19" font-weight="600" fill="#00766e" text-anchor="start">MAMEM III</text>
+<circle cx="271.19" cy="175.00" r="4.7" fill="#61aaa5"/>
+<circle cx="272.59" cy="166.00" r="4.7" fill="#61aaa5"/>
+<circle cx="276.39" cy="184.00" r="4.7" fill="#61aaa5"/>
+<circle cx="285.99" cy="175.00" r="4.7" fill="#61aaa5"/>
+<circle cx="288.13" cy="166.00" r="4.7" fill="#61aaa5"/>
+<circle cx="293.23" cy="184.00" r="4.7" fill="#61aaa5"/>
+<circle cx="304.17" cy="175.00" r="4.7" fill="#61aaa5"/>
+<circle cx="309.08" cy="166.00" r="4.7" fill="#61aaa5"/>
+<circle cx="309.88" cy="184.00" r="4.7" fill="#61aaa5"/>
+<circle cx="311.29" cy="175.00" r="4.7" fill="#61aaa5"/>
+<circle cx="333.44" cy="175.00" r="4.7" fill="#61aaa5"/>
+<path d="M295.94299951385517 166l8 9 -8 9 -8 -9Z" stroke="white" stroke-width="1.5" fill="#142f43"/>
+<text x="614" y="181" font-family="Arial" font-size="20" font-weight="600" fill="#142f43" text-anchor="end">+0.3</text>
+<line x1="4" y1="194" x2="616" y2="194" stroke="#d4dfe3" stroke-width="2"/>
+<text x="5" y="220" font-family="Arial" font-size="19" font-weight="600" fill="#40599f" text-anchor="start">IV-2a</text>
+<circle cx="274.86" cy="214.00" r="4.7" fill="#8998c3"/>
+<circle cx="285.49" cy="214.00" r="4.7" fill="#8998c3"/>
+<circle cx="286.13" cy="205.00" r="4.7" fill="#8998c3"/>
+<circle cx="289.20" cy="223.00" r="4.7" fill="#8998c3"/>
+<circle cx="313.20" cy="214.00" r="4.7" fill="#8998c3"/>
+<circle cx="322.22" cy="214.00" r="4.7" fill="#8998c3"/>
+<circle cx="337.16" cy="214.00" r="4.7" fill="#8998c3"/>
+<circle cx="389.43" cy="214.00" r="4.7" fill="#8998c3"/>
+<circle cx="397.40" cy="205.00" r="4.7" fill="#8998c3"/>
+<path d="M321.6777302027514 205l8 9 -8 9 -8 -9Z" stroke="white" stroke-width="1.5" fill="#142f43"/>
+<text x="614" y="220" font-family="Arial" font-size="20" font-weight="600" fill="#142f43" text-anchor="end">+5.8</text>
+<text x="5" y="259" font-family="Arial" font-size="19" font-weight="600" fill="#40599f" text-anchor="start">IV-2b</text>
+<circle cx="194.27" cy="253.00" r="4.7" fill="#8998c3"/>
+<circle cx="263.85" cy="253.00" r="4.7" fill="#8998c3"/>
+<circle cx="285.77" cy="253.00" r="4.7" fill="#8998c3"/>
+<circle cx="291.88" cy="244.00" r="4.7" fill="#8998c3"/>
+<circle cx="295.01" cy="253.00" r="4.7" fill="#8998c3"/>
+<circle cx="297.03" cy="262.00" r="4.7" fill="#8998c3"/>
+<circle cx="302.40" cy="244.00" r="4.7" fill="#8998c3"/>
+<circle cx="308.98" cy="253.00" r="4.7" fill="#8998c3"/>
+<circle cx="338.73" cy="253.00" r="4.7" fill="#8998c3"/>
+<path d="M286.4355196203841 244l8 9 -8 9 -8 -9Z" stroke="white" stroke-width="1.5" fill="#142f43"/>
+<text x="614" y="259" font-family="Arial" font-size="20" font-weight="600" fill="#142f43" text-anchor="end">-1.7</text>
+<text x="5" y="298" font-family="Arial" font-size="19" font-weight="600" fill="#40599f" text-anchor="start">EEGMMIDB</text>
+<circle cx="268.29" cy="292.00" r="4.7" fill="#8998c3"/>
+<circle cx="294.76" cy="292.00" r="4.7" fill="#8998c3"/>
+<circle cx="300.99" cy="283.00" r="4.7" fill="#8998c3"/>
+<circle cx="313.88" cy="292.00" r="4.7" fill="#8998c3"/>
+<circle cx="315.81" cy="283.00" r="4.7" fill="#8998c3"/>
+<circle cx="322.01" cy="301.00" r="4.7" fill="#8998c3"/>
+<circle cx="335.19" cy="292.00" r="4.7" fill="#8998c3"/>
+<circle cx="335.19" cy="283.00" r="4.7" fill="#8998c3"/>
+<circle cx="356.50" cy="292.00" r="4.7" fill="#8998c3"/>
+<path d="M315.8451760912699 283l8 9 -8 9 -8 -9Z" stroke="white" stroke-width="1.5" fill="#142f43"/>
+<text x="614" y="298" font-family="Arial" font-size="20" font-weight="600" fill="#142f43" text-anchor="end">+4.6</text>
+<line x1="4" y1="311" x2="616" y2="311" stroke="#d4dfe3" stroke-width="2"/>
+<text x="5" y="337" font-family="Arial" font-size="19" font-weight="600" fill="#cb561c" text-anchor="start">BNCI-008</text>
+<circle cx="286.75" cy="331.00" r="4.7" fill="#df9672"/>
+<circle cx="290.43" cy="322.00" r="4.7" fill="#df9672"/>
+<circle cx="290.64" cy="340.00" r="4.7" fill="#df9672"/>
+<circle cx="296.55" cy="331.00" r="4.7" fill="#df9672"/>
+<circle cx="303.32" cy="322.00" r="4.7" fill="#df9672"/>
+<circle cx="304.28" cy="340.00" r="4.7" fill="#df9672"/>
+<circle cx="327.28" cy="331.00" r="4.7" fill="#df9672"/>
+<circle cx="341.34" cy="331.00" r="4.7" fill="#df9672"/>
+<path d="M305.0748424369748 322l8 9 -8 9 -8 -9Z" stroke="white" stroke-width="1.5" fill="#142f43"/>
+<text x="614" y="337" font-family="Arial" font-size="20" font-weight="600" fill="#142f43" text-anchor="end">+2.3</text>
+<text x="5" y="376" font-family="Arial" font-size="19" font-weight="600" fill="#cb561c" text-anchor="start">BNCI-009</text>
+<circle cx="261.16" cy="370.00" r="4.7" fill="#df9672"/>
+<circle cx="277.39" cy="370.00" r="4.7" fill="#df9672"/>
+<circle cx="277.84" cy="361.00" r="4.7" fill="#df9672"/>
+<circle cx="283.92" cy="379.00" r="4.7" fill="#df9672"/>
+<circle cx="292.98" cy="370.00" r="4.7" fill="#df9672"/>
+<circle cx="307.38" cy="370.00" r="4.7" fill="#df9672"/>
+<circle cx="311.04" cy="361.00" r="4.7" fill="#df9672"/>
+<circle cx="337.07" cy="370.00" r="4.7" fill="#df9672"/>
+<circle cx="348.60" cy="370.00" r="4.7" fill="#df9672"/>
+<circle cx="371.28" cy="370.00" r="4.7" fill="#df9672"/>
+<path d="M306.86580882352945 361l8 9 -8 9 -8 -9Z" stroke="white" stroke-width="1.5" fill="#142f43"/>
+<text x="614" y="376" font-family="Arial" font-size="20" font-weight="600" fill="#142f43" text-anchor="end">+2.7</text>
+<circle cx="108.00" cy="452.00" r="5" fill="#426174"/>
+<text x="122" y="459" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="start">Participant</text>
+<path d="M285 443l8 9 -8 9 -8 -9Z" fill="#142f43"/>
+<text x="302" y="459" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="start">Dataset mean</text>
+</svg>

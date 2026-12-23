@@ -1,0 +1,218 @@
+[
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/008-2014/A01.mat",
+    "sha256": "cdf9bca4f48c61ee9c9ba998382a4e84392918c9dbc5a43f45ee0052614e25bd",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      3400,
+      680
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/008-2014/A02.mat",
+    "sha256": "0023ee04e4a113231c125bcfdf59780ed95d858a5e5c0bc993701eb6c9652894",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      3400,
+      680
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/008-2014/A03.mat",
+    "sha256": "820287459d83e5512e3ac00cdb25d1806b26518daba14281c61983b230f9dd9f",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      3400,
+      680
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/008-2014/A04.mat",
+    "sha256": "65b14803eb38fda4910cca1103e4b527be1624155f106fe8083861bbf3e644e3",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      3400,
+      680
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/008-2014/A05.mat",
+    "sha256": "d372ae2c39ece0c8dded986307e70ebb7f4bdf2c5c2fa2382c8ba489fb59f200",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      3400,
+      680
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/008-2014/A06.mat",
+    "sha256": "8320e78fb0d73baa03857c4976a4b4d8e605b1c9a7a4cf2e5e80e1bb6fd30337",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      3400,
+      680
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/008-2014/A07.mat",
+    "sha256": "444d9da58332f58e89e7cdd39f9d9e7b0cb8ee4fd01ce03ef3ce57e53068f47c",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      3400,
+      680
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/008-2014/A08.mat",
+    "sha256": "7b5d249058dcac4ad477ea8591256d51c19df384551eba82b6c88e3ae6333571",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      3400,
+      680
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A01S.mat",
+    "sha256": "beddf78f1834ddef15553e32c9d18c46bc9b3fd244ef3a8e2fe362066dfb027d",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A02S.mat",
+    "sha256": "d6b40d723b90bb9a71127be66d7c3f66a13861cacafdb7c45efbcb8fcf9a726e",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A03S.mat",
+    "sha256": "a19b5a0e1e59e2aea04c6d21ad19b6cf11f7eb2074dd59617bb9effd5b30d212",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A04S.mat",
+    "sha256": "3958a8fcfc65255629640a89dcd17cd8f374a8d9df2c6c7b807bfb5fae256419",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A05S.mat",
+    "sha256": "46f42354ec901ea24a3a5f5a7755af7e3bedc5b3f1ac5d0094f6874f9132e53c",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A06S.mat",
+    "sha256": "fb8045eae01d52bff6c0d9eff3233992e579fd12d4253ea3bbb5a1e64ea19081",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A07S.mat",
+    "sha256": "d21a920cf252e68fb02153afbfcc6114df50d5c8b082ae48317473776866fd4d",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A08S.mat",
+    "sha256": "c1e9716f0c48cc78b59892a2ca6e707f66ce8c054da499f43298768e5270074b",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A09S.mat",
+    "sha256": "c760087eac882541b2a67fc7d0a2cd698eb9ee469687c8fa2e59ed3d10ba4d48",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  },
+  {
+    "source": "https://lampx.tugraz.at/~bci/database/009-2014/A10S.mat",
+    "sha256": "22361acbc546e7f0f1ef7af7789088068df1bb37bd51f00b4786975c544ddc5e",
+    "calibration": [
+      3,
+      3
+    ],
+    "test": [
+      1360,
+      272
+    ]
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "file": "PhysionetMI/SHA256SUMS.txt",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/SHA256SUMS.txt",
+    "bytes": 259919,
+    "sha256": "7f5d16957d8ee7bce86cc7ccba0e5994f63f33781607eb3f838392d49311a208"
+  },
+  {
+    "file": "PhysionetMI/S001R04.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R04.edf",
+    "bytes": 2596896,
+    "sha256": "3d161f88e1c00632585287d2ce584c2bc0f08862438eb255ea8723e00fac693d"
+  },
+  {
+    "file": "PhysionetMI/S001R08.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R08.edf",
+    "bytes": 2596896,
+    "sha256": "358fb5189220725141968ae285fbe9e3f36210b834ffba71d940af308e3aca68"
+  },
+  {
+    "file": "PhysionetMI/S001R12.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R12.edf",
+    "bytes": 2596896,
+    "sha256": "2b281c9b687b4c4176e83251d74743721f2d6ebd76656a972a3b9c44d9d88cd5"
+  },
+  {
+    "file": "PhysionetMI/S002R04.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S002/S002R04.edf",
+    "bytes": 2555616,
+    "sha256": "fcd37831378c411d50c223d97ffbc00949be2271d093f1d8e56bbe7c02bd1539"
+  },
+  {
+    "file": "PhysionetMI/S002R08.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S002/S002R08.edf",
+    "bytes": 2555616,
+    "sha256": "02d64941f6bcd1635bc7dd187a9553331b73933e9771f4e7c59249dfc5632c5a"
+  },
+  {
+    "file": "PhysionetMI/S002R12.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S002/S002R12.edf",
+    "bytes": 2555616,
+    "sha256": "a3d166b23375942a5ccf352924f7766f0ca9cfd1bac7951175e710d978f5239f"
+  },
+  {
+    "file": "PhysionetMI/S003R04.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S003/S003R04.edf",
+    "bytes": 2596896,
+    "sha256": "7d0732eea963488a53153835524e55c2b68220b0a0c7c5be99e535a9f5367e7f"
+  },
+  {
+    "file": "PhysionetMI/S003R08.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S003/S003R08.edf",
+    "bytes": 2596896,
+    "sha256": "0f50978bb972e693b8c758a9223a2d9fa35c7f117226391090bcc32a83ce765d"
+  },
+  {
+    "file": "PhysionetMI/S003R12.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S003/S003R12.edf",
+    "bytes": 2596896,
+    "sha256": "bbf7137bfa7905724741e95359fa090439d4422c07bdba16c792acb09ebd6421"
+  },
+  {
+    "file": "PhysionetMI/S004R04.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S004/S004R04.edf",
+    "bytes": 2555616,
+    "sha256": "c9ddf0294961f0b877192a2479802b9c6c88403682a17b5ad679fd6485aa6f59"
+  },
+  {
+    "file": "PhysionetMI/S004R08.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S004/S004R08.edf",
+    "bytes": 2555616,
+    "sha256": "1ab5909b183413283a7ea76e35311a68a4688558f0044b9faab3987291cbdb92"
+  },
+  {
+    "file": "PhysionetMI/S004R12.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S004/S004R12.edf",
+    "bytes": 2555616,
+    "sha256": "c44b7be0464d86be4d460ec66432869b7b3e8dcaa2067af02d6e772abf5c11de"
+  },
+  {
+    "file": "PhysionetMI/S005R04.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S005/S005R04.edf",
+    "bytes": 2555616,
+    "sha256": "956d0857b17b040955fee9b2384f818f85bfb02248c387d9aa7930c42934ca0c"
+  },
+  {
+    "file": "PhysionetMI/S005R08.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S005/S005R08.edf",
+    "bytes": 2555616,
+    "sha256": "eeed6c328ee256dd2c20d1808e05819bed4ce56b8de1c57914ded00565b6b7bc"
+  },
+  {
+    "file": "PhysionetMI/S005R12.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S005/S005R12.edf",
+    "bytes": 2555616,
+    "sha256": "dfaf07c8ecc583b07363485596258e66a75fb33169496c62918c6dd0803814ce"
+  },
+  {
+    "file": "PhysionetMI/S006R04.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S006/S006R04.edf",
+    "bytes": 2555616,
+    "sha256": "4bd532bb728e1f2ed2afc0a5c162830a07465b6a4a58e105d1316c6ff1921f3b"
+  },
+  {
+    "file": "PhysionetMI/S006R08.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S006/S006R08.edf",
+    "bytes": 2555616,
+    "sha256": "006e55ec16590f5f5b9230ac53a2f8fd0660960fa7b4b512ff61f8f7e2f8714e"
+  },
+  {
+    "file": "PhysionetMI/S006R12.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S006/S006R12.edf",
+    "bytes": 2555616,
+    "sha256": "296b5cb14549098dc55ee047cc9ff63faccf480e432b94797ff73cc7209b7353"
+  },
+  {
+    "file": "PhysionetMI/S007R04.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S007/S007R04.edf",
+    "bytes": 2596896,
+    "sha256": "3b31e50c4a5ebbb25459b1ebdf802b7ca86010857637580aacd53067350553a6"
+  },
+  {
+    "file": "PhysionetMI/S007R08.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S007/S007R08.edf",
+    "bytes": 2596896,
+    "sha256": "fa8cfc38727e908be4626cf82b19533f7a761f102319696e53e4ee2d61b1092b"
+  },
+  {
+    "file": "PhysionetMI/S007R12.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S007/S007R12.edf",
+    "bytes": 2596896,
+    "sha256": "70cd3287d6b4821661521954206f86dde9f5e62904edd76cc0cf1d03fe112df3"
+  },
+  {
+    "file": "PhysionetMI/S008R04.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S008/S008R04.edf",
+    "bytes": 2555616,
+    "sha256": "034a26131e1425e6374a459e5887b1f831f7bfdb101a3658d2cd07620cf2c06b"
+  },
+  {
+    "file": "PhysionetMI/S008R08.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S008/S008R08.edf",
+    "bytes": 2555616,
+    "sha256": "534c25b65a4fa68afe29a5c0272a686ac474e638c86521b177660d888401f374"
+  },
+  {
+    "file": "PhysionetMI/S008R12.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S008/S008R12.edf",
+    "bytes": 2555616,
+    "sha256": "ddced4ba4dc801313554039823fa1826d0dd52648f87a5ee5ada8e9cdd0678c8"
+  },
+  {
+    "file": "PhysionetMI/S009R04.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S009/S009R04.edf",
+    "bytes": 2555616,
+    "sha256": "705f53460954e465e7a6ef45bd1f64e675548c08e9238dfb1f448713f9e559f8"
+  },
+  {
+    "file": "PhysionetMI/S009R08.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S009/S009R08.edf",
+    "bytes": 2555616,
+    "sha256": "a8121c688ffca3db1d3b1f61dd53d6636ac91763cd2269b39636c65dfc6e4fe2"
+  },
+  {
+    "file": "PhysionetMI/S009R12.edf",
+    "source": "https://physionet.org/files/eegmmidb/1.0.0/S009/S009R12.edf",
+    "bytes": 2555616,
+    "sha256": "0c3f9700d6bfd8a8dd797803d61b80852688709011e5863f4e13e9ec3948191f"
+  },
+  {
+    "file": "BNCI2014_001/A01T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A01T.mat",
+    "bytes": 42806453,
+    "sha256": "054f02e70cf9c4ada1517e9b9864f45407939c1062c6793516585c6f511d0325"
+  },
+  {
+    "file": "BNCI2014_001/A01E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A01E.mat",
+    "bytes": 43772146,
+    "sha256": "53d415f39c3d7b0c88b894d7b08d99bcdfe855ede63831d3691af1a45607fb62"
+  },
+  {
+    "file": "BNCI2014_004/B01T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B01T.mat",
+    "bytes": 34203437,
+    "sha256": "0da6e77ab0dab5b4aa1d2d5a6a542ac02f6768d3b7a76b0abe896ec1cf259919"
+  },
+  {
+    "file": "BNCI2014_004/B01E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B01E.mat",
+    "bytes": 18595217,
+    "sha256": "5effd365ae3733402286f2eea6b1ce482680a9f9ffc55c0b41bc63061a0161b5"
+  },
+  {
+    "file": "BNCI2014_001/A02T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A02T.mat",
+    "bytes": 43068077,
+    "sha256": "5ddd5cb520b1692c3ba1363f48d98f58f0e46f3699ee50d749947950fc39db27"
+  },
+  {
+    "file": "BNCI2014_001/A02E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A02E.mat",
+    "bytes": 44218409,
+    "sha256": "d63c454005d3a9b41d8440629482e855afc823339bdd0b5721842a7ee9cc7b12"
+  },
+  {
+    "file": "BNCI2014_004/B02T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B02T.mat",
+    "bytes": 33060824,
+    "sha256": "1c4ace3eee8d72ca184fa6995a9466939b71175b8b3a129bdaa838a85adf6473"
+  },
+  {
+    "file": "BNCI2014_004/B02E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B02E.mat",
+    "bytes": 16538614,
+    "sha256": "f057ada16e36e7d58e5670b705ab41aec1175afde0a1e1e0b96cae58dbc7a083"
+  },
+  {
+    "file": "BNCI2014_001/A03T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A03T.mat",
+    "bytes": 44057065,
+    "sha256": "7e731ee8b681d5da6ecb11ae1d4e64b1653c7f15aad5d6b7620b25ce53141e80"
+  },
+  {
+    "file": "BNCI2014_001/A03E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A03E.mat",
+    "bytes": 42316292,
+    "sha256": "d4229267ec7624fa8bd3af5cbebac17f415f7c722de6cb676748f8cb3b717d97"
+  },
+  {
+    "file": "BNCI2014_004/B03T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B03T.mat",
+    "bytes": 35581243,
+    "sha256": "4ae1b23b4b4359151787a1a61d3acea128719677c49bfaf0113748cffece3b98"
+  },
+  {
+    "file": "BNCI2014_004/B03E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B03E.mat",
+    "bytes": 19310824,
+    "sha256": "6fca9dd9cbbdbb53dd8fb2798feed8e22669a91d1259fdac6695855756181353"
+  },
+  {
+    "file": "BNCI2014_001/A04T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A04T.mat",
+    "bytes": 37150377,
+    "sha256": "15850d81b95fc88cc8b9589eb9b713d49fa071e28adaf32d675b3eaa30591d6e"
+  },
+  {
+    "file": "BNCI2014_001/A04E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A04E.mat",
+    "bytes": 41730824,
+    "sha256": "81916dff2c12997974ba50ffc311da006ea66e525010d010765f0047e771c86a"
+  },
+  {
+    "file": "BNCI2014_004/B04T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B04T.mat",
+    "bytes": 35749247,
+    "sha256": "e7230d6d28a9e81d3afdf7ba5d363979e0186dbbc5a73f66d4b713be020ce960"
+  },
+  {
+    "file": "BNCI2014_004/B04E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B04E.mat",
+    "bytes": 17900104,
+    "sha256": "a08bbc7efb12a29b9ac901c810a42f84053a268b567c0c5c705d401038c6d7f6"
+  },
+  {
+    "file": "BNCI2014_001/A05T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A05T.mat",
+    "bytes": 42452392,
+    "sha256": "77387d3b669f4ed9a7c1dac4dcba4c2c40c8910bae20fb961bb7cf5a94912950"
+  },
+  {
+    "file": "BNCI2014_001/A05E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A05E.mat",
+    "bytes": 44392496,
+    "sha256": "8b357470865610c28b2f1d351beac247a56a856f02b2859d650736eb2ef77808"
+  },
+  {
+    "file": "BNCI2014_004/B05T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B05T.mat",
+    "bytes": 35047531,
+    "sha256": "53166e2cf1a97576262b3f2f27395f489af6fda15ade5c3b3cdd2c89f7df0d79"
+  },
+  {
+    "file": "BNCI2014_004/B05E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B05E.mat",
+    "bytes": 17493104,
+    "sha256": "a395a547e62241f6bf69b1b42828d394f997189271ebd90d5ff4dde4e4e9e757"
+  },
+  {
+    "file": "BNCI2014_001/A06T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A06T.mat",
+    "bytes": 44581256,
+    "sha256": "4dc3be1b0d60279134d1220323c73c68cf73799339a7fb224087a3c560a9a7e2"
+  },
+  {
+    "file": "BNCI2014_001/A06E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A06E.mat",
+    "bytes": 43395510,
+    "sha256": "bf67a40621b74b6af7a986c2f6edfff7fc2bbbca237aadd07b575893032998d1"
+  },
+  {
+    "file": "BNCI2014_004/B06T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B06T.mat",
+    "bytes": 36512412,
+    "sha256": "d69f679ea33121a9202901d5b62efb50f8ed004fa8ad70d10a59351493ffdad8"
+  },
+  {
+    "file": "BNCI2014_004/B06E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B06E.mat",
+    "bytes": 19381269,
+    "sha256": "c13d76a3bcd6fd445482e3268d38ebd51f28ea286869fc22c47c6d39857b2f2f"
+  },
+  {
+    "file": "BNCI2014_001/A07T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A07T.mat",
+    "bytes": 42809746,
+    "sha256": "43b6bbef0be78f0ac2b66cb2d9679091f1f5b7f0a5d4ebef73d2c7cc8e11aa96"
+  },
+  {
+    "file": "BNCI2014_001/A07E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A07E.mat",
+    "bytes": 42242294,
+    "sha256": "b9aaec73dcee002fab84ee98e938039a67bf6a3cbf4fc86d5d8df198cfe4c323"
+  },
+  {
+    "file": "BNCI2014_004/B07T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B07T.mat",
+    "bytes": 33061422,
+    "sha256": "0b79522d66710a88f852b83802c7bffd015226d765480f60f16b6bedc5ea33c2"
+  },
+  {
+    "file": "BNCI2014_004/B07E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B07E.mat",
+    "bytes": 17883151,
+    "sha256": "29900042a1adee5f722410f8e52e46961f356b68d5a7906df05df04319fde2f1"
+  },
+  {
+    "file": "BNCI2014_001/A08T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A08T.mat",
+    "bytes": 45032065,
+    "sha256": "7a4b3bd602d5bc307d3f4527fca2cf076659e94aca584dd64f6286fd413a82f2"
+  },
+  {
+    "file": "BNCI2014_001/A08E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A08E.mat",
+    "bytes": 46282127,
+    "sha256": "0eedbd89790c7d621c8eef68065ddecf80d437bbbcf60321d9253e2305f294f7"
+  },
+  {
+    "file": "BNCI2014_004/B08T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B08T.mat",
+    "bytes": 38046816,
+    "sha256": "d96bdfd0c8331f238740c10ff03121dc3e3a20a4b1254840c5cc4878aa149b67"
+  },
+  {
+    "file": "BNCI2014_004/B08E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B08E.mat",
+    "bytes": 18959016,
+    "sha256": "d616cd7f843e899fb01cd1fa86a2a8dd0fd2f2e4db94ab3a09e6b9f8d5a6399a"
+  },
+  {
+    "file": "BNCI2014_001/A09T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A09T.mat",
+    "bytes": 44785478,
+    "sha256": "b28d8a262c779c8cad9cc80ee6aa9c5691cfa6617c03befe490a090347ebd15c"
+  },
+  {
+    "file": "BNCI2014_001/A09E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/001-2014/A09E.mat",
+    "bytes": 44780912,
+    "sha256": "5d79649a42df9d51215def8ffbdaf1c3f76c54b88b9bbaae721e8c6fd972cc36"
+  },
+  {
+    "file": "BNCI2014_004/B09T.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B09T.mat",
+    "bytes": 33324824,
+    "sha256": "4f017991a64ceabb2ca73abf6f3c620b2b8fd7468184f52a8444dfdec1ee2adc"
+  },
+  {
+    "file": "BNCI2014_004/B09E.mat",
+    "source": "https://lampx.tugraz.at/~bci/database/004-2014/B09E.mat",
+    "bytes": 17332216,
+    "sha256": "99f3937393a3c4982beda69850cf3c6cde98dd33e1733a9d67a787e10f407bfd"
+  }
+]

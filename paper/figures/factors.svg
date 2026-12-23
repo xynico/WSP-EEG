@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="357" viewBox="0 0 584 357">
+<title>Effects of exchanging right singular vectors or singular values</title>
+<rect width="584" height="357" fill="white"/>
+<circle cx="44.00" cy="17.00" r="7" fill="#cb561c"/>
+<text x="58" y="24" font-family="Arial" font-size="21" font-weight="500" fill="#142f43" text-anchor="start">Borrow axes</text>
+<circle cx="267.00" cy="17.00" r="7" fill="#00766e"/>
+<text x="282" y="24" font-family="Arial" font-size="21" font-weight="500" fill="#142f43" text-anchor="start">Borrow gains</text>
+<text x="579" y="24" font-family="Arial" font-size="19" font-weight="600" fill="#426174" text-anchor="end">Gap</text>
+<line x1="88.75" y1="43" x2="88.75" y2="299" stroke="#d8e0e3" stroke-width="1.4"/>
+<text x="88.75" y="320" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">40</text>
+<line x1="158.25" y1="43" x2="158.25" y2="299" stroke="#d8e0e3" stroke-width="1.4"/>
+<text x="158.25" y="320" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">50</text>
+<line x1="227.75" y1="43" x2="227.75" y2="299" stroke="#d8e0e3" stroke-width="1.4"/>
+<text x="227.75" y="320" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">60</text>
+<line x1="297.25" y1="43" x2="297.25" y2="299" stroke="#d8e0e3" stroke-width="1.4"/>
+<text x="297.25" y="320" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">70</text>
+<line x1="366.75" y1="43" x2="366.75" y2="299" stroke="#d8e0e3" stroke-width="1.4"/>
+<text x="366.75" y="320" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">80</text>
+<line x1="436.25" y1="43" x2="436.25" y2="299" stroke="#d8e0e3" stroke-width="1.4"/>
+<text x="436.25" y="320" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">90</text>
+<line x1="505.75" y1="43" x2="505.75" y2="299" stroke="#d8e0e3" stroke-width="1.4"/>
+<text x="505.75" y="320" font-family="Arial" font-size="18" font-weight="400" fill="#426174" text-anchor="middle">100</text>
+<text x="45" y="61.0" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S1</text>
+<line x1="173.80169753086423" y1="55.0" x2="369.53858024691345" y2="55.0" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="173.80" cy="55.00" r="6.4" fill="#cb561c"/>
+<circle cx="369.54" cy="55.00" r="6.4" fill="#00766e"/>
+<text x="580" y="61.0" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+28.2</text>
+<text x="45" y="86.5" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S2</text>
+<line x1="89.60802469135807" y1="80.5" x2="340.58024691358025" y2="80.5" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="89.61" cy="80.50" r="6.4" fill="#cb561c"/>
+<circle cx="340.58" cy="80.50" r="6.4" fill="#00766e"/>
+<text x="580" y="86.5" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+36.1</text>
+<text x="45" y="112.0" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S3</text>
+<line x1="368.46604938271616" y1="106.0" x2="419.4112654320988" y2="106.0" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="368.47" cy="106.00" r="6.4" fill="#cb561c"/>
+<circle cx="419.41" cy="106.00" r="6.4" fill="#00766e"/>
+<text x="580" y="112.0" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+7.3</text>
+<text x="45" y="137.5" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S4</text>
+<line x1="429.6003086419753" y1="131.5" x2="505.75" y2="131.5" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="429.60" cy="131.50" r="6.4" fill="#cb561c"/>
+<circle cx="505.75" cy="131.50" r="6.4" fill="#00766e"/>
+<text x="580" y="137.5" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+11.0</text>
+<text x="45" y="163.0" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S5</text>
+<line x1="475.18287037037044" y1="157.0" x2="505.75" y2="157.0" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="475.18" cy="157.00" r="6.4" fill="#cb561c"/>
+<circle cx="505.75" cy="157.00" r="6.4" fill="#00766e"/>
+<text x="580" y="163.0" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+4.4</text>
+<text x="45" y="188.5" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S6</text>
+<line x1="460.1674382716049" y1="182.5" x2="500.92361111111114" y2="182.5" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="460.17" cy="182.50" r="6.4" fill="#cb561c"/>
+<circle cx="500.92" cy="182.50" r="6.4" fill="#00766e"/>
+<text x="580" y="188.5" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+5.9</text>
+<text x="45" y="214.0" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S7</text>
+<line x1="380.8001543209877" y1="208.0" x2="485.9081790123456" y2="208.0" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="380.80" cy="208.00" r="6.4" fill="#cb561c"/>
+<circle cx="485.91" cy="208.00" r="6.4" fill="#00766e"/>
+<text x="580" y="214.0" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+15.1</text>
+<text x="45" y="239.5" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S8</text>
+<line x1="463.9212962962963" y1="233.5" x2="496.09722222222223" y2="233.5" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="463.92" cy="233.50" r="6.4" fill="#cb561c"/>
+<circle cx="496.10" cy="233.50" r="6.4" fill="#00766e"/>
+<text x="580" y="239.5" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+4.6</text>
+<text x="45" y="265.0" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S9</text>
+<line x1="452.12345679012344" y1="259.0" x2="496.09722222222223" y2="259.0" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="452.12" cy="259.00" r="6.4" fill="#cb561c"/>
+<circle cx="496.10" cy="259.00" r="6.4" fill="#00766e"/>
+<text x="580" y="265.0" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+6.3</text>
+<text x="45" y="290.5" font-family="Arial" font-size="19" font-weight="400" fill="#426174" text-anchor="end">S10</text>
+<line x1="311.0856481481481" y1="284.5" x2="388.8441358024692" y2="284.5" stroke="#9db6bc" stroke-width="3.2"/>
+<circle cx="311.09" cy="284.50" r="6.4" fill="#cb561c"/>
+<circle cx="388.84" cy="284.50" r="6.4" fill="#00766e"/>
+<text x="580" y="290.5" font-family="Arial" font-size="18" font-weight="500" fill="#142f43" text-anchor="end">+11.2</text>
+<text x="294" y="351" font-family="Arial" font-size="20" font-weight="500" fill="#142f43" text-anchor="middle">Accuracy (%)</text>
+</svg>
